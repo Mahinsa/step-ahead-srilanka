@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 650">
+  <defs>
+    <style>
+      .teal { fill: #1b8c8f; }
+      .pink {
+        fill: none;
+        stroke: #c2185b;
+        stroke-width: 14;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .text-main {
+        fill: #1b8c8f;
+        font-family: "Georgia", serif;
+        font-size: 82px;
+        font-weight: 700;
+      }
+      .text-sub {
+        fill: #1b8c8f;
+        font-family: "Arial", sans-serif;
+        font-size: 34px;
+        letter-spacing: 6px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+
+  <!-- Steps -->
+  <path class="pink" d="M200 300 H270 V250 H340 V200 H410"/>
+
+  <!-- Person -->
+  <circle cx="225" cy="180" r="20" class="pink"/>
+  <path class="pink" d="M225 200 V260"/>
+  <path class="pink" d="M225 220 L195 255"/>
+  <path class="pink" d="M225 220 L260 245"/>
+
+  <!-- Flag -->
+  <path class="pink" d="M410 200 V150"/>
+  <path class="pink" d="M410 150 Q455 165 410 185"/>
+
+  <!-- Text -->
+  <text x="300" y="480" text-anchor="middle" class="text-main">
+    Step Ahead
+  </text>
+  <text x="300" y="535" text-anchor="middle" class="text-sub">
+    SRI LANKA
+  </text>
+</svg>
