@@ -13,6 +13,7 @@ import {
   Clock,
   PenTool,
   Divide,
+  ExternalLink,
 } from "lucide-react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -68,6 +69,33 @@ const ImageDownloadCardFor5P = ({
           href={downloadPath}
           download
           /* Adjusted padding and text size to fit the smaller 1/4 image scale */
+          className="bg-white text-[#30718A] px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 shadow-xl hover:scale-105 transition-transform whitespace-nowrap"
+        >
+          <Download size={16} /> Download
+        </a>
+      </div>
+    </div>
+  </div>
+);
+
+const ImageDownloadCardCalmStrategies = ({
+  src,
+  alt,
+  downloadPath,
+}: {
+  src: string;
+  alt: string;
+  downloadPath: string;
+}) => (
+  <div className="relative overflow-hidden rounded-xl border border-gray-200 shadow-lg bg-white p-4 h-full">
+    <div className="relative rounded-lg overflow-hidden h-64 md:h-96 w-full">
+      <img src={src} alt={alt} className="w-full h-full object-cover" />
+
+      {/* Permanent Dimming overlay (No group-hover needed) */}
+      <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
+        <a
+          href={downloadPath}
+          download
           className="bg-white text-[#30718A] px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 shadow-xl hover:scale-105 transition-transform whitespace-nowrap"
         >
           <Download size={16} /> Download
@@ -383,14 +411,13 @@ export default function AssistiveTechPage() {
                 Help students manage time and stay focused by showing how long
                 they have for a task or break.
               </p>
-              <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
-                Checklists
-              </h2>
-              <p className="text-lg text-gray-600  leading-relaxed">
-                Break tasks into manageable steps, supporting organization,
-                independence, and task completion.
-              </p>
+              <div className="max-w-3xl mx-auto">
+                <ImageDownloadCard
+                  src="/at/timers.jpeg"
+                  alt="timers"
+                  downloadPath="/udl/timers.jpeg"
+                />
+              </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Noise-Cancelling Headphones
@@ -446,6 +473,13 @@ export default function AssistiveTechPage() {
                 Suggest words as students type and offer spelling or grammar
                 support, helping improve writing fluency and accuracy.
               </p>
+              <div className="max-w-3xl mx-auto">
+                <ImageDownloadCard
+                  src="/at/wordprediction.jpeg"
+                  alt="wordprediction"
+                  downloadPath="/udl/wordprediction.jpeg"
+                />
+              </div>
             </div>
 
             <div className="space-y-6 text-lg leading-relaxed text-gray-700 mt-16">
@@ -473,6 +507,61 @@ export default function AssistiveTechPage() {
                 is to support self-regulation and concentration without
                 interrupting classroom learning.
               </p>
+
+              {/* JPEG Preview Section*/}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8 }}
+                className="mt-20"
+              >
+                {/* Modern Browser Frame */}
+                <div className="relative max-w-5xl mx-auto">
+                  <div className="bg-gray-800 rounded-t-xl p-3 flex items-center gap-2 shadow-2xl">
+                    <div className="flex gap-1.5">
+                      <div className="w-3 h-3 rounded-full bg-red-500" />
+                      <div className="w-3 h-3 rounded-full bg-yellow-500" />
+                      <div className="w-3 h-3 rounded-full bg-green-500" />
+                    </div>
+                  </div>
+
+                  <div className="bg-white border-x border-b border-gray-200 rounded-b-xl overflow-hidden shadow-2xl h-[600px] relative group">
+                    {/* Fallback & Loading State */}
+                    <div className="absolute inset-0 flex items-center justify-center bg-gray-50 -z-10">
+                      <div className="text-center">
+                        <FileText
+                          className="mx-auto mb-2 text-gray-300 animate-pulse"
+                          size={48}
+                        />
+                        <p className="text-gray-400 text-sm">
+                          Loading Image...
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Changed iframe to img for better JPEG handling */}
+                    <div className="w-full h-full overflow-y-auto bg-gray-100">
+                      <img
+                        src="/at/cftools.jpeg"
+                        alt="Common Fidget Tools Preview"
+                        className="w-full h-auto min-h-full object-top object-contain"
+                      />
+                    </div>
+
+                    {/* Modern Overlay Action Button */}
+                    <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      <a
+                        href="/at/cftools.jpeg"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="bg-[#30718A] hover:bg-[#255a6e] text-white px-8 py-3 rounded-full font-bold shadow-xl flex items-center gap-2"
+                      >
+                        <ExternalLink size={18} /> View Full Image
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
 
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
@@ -513,6 +602,32 @@ export default function AssistiveTechPage() {
                   Mindful Listening or Visualization – Focusing on sounds or
                   mental images of calm places to settle the mind.
                 </h2>
+              </div>
+              <div className="mb-8 flex flex-row items-stretch justify-center gap-6">
+                {/* We use items-stretch so all column divs take the height of the tallest item.
+      Removing 'max-w-3xl' and 'mx-auto' from individual divs to allow them to sit side-by-side.
+  */}
+                <div className="flex-1 min-w-0">
+                  <ImageDownloadCardCalmStrategies
+                    src="/at/butterfly.jpeg"
+                    alt="butterfly"
+                    downloadPath="/udl/butterfly.jpeg"
+                  />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <ImageDownloadCardCalmStrategies
+                    src="/at/rainbow.jpeg"
+                    alt="rainbow"
+                    downloadPath="/udl/rainbow.jpeg"
+                  />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <ImageDownloadCardCalmStrategies
+                    src="/at/5fingers.jpeg"
+                    alt="fivefingers"
+                    downloadPath="/udl/5fingers.jpeg"
+                  />
+                </div>
               </div>
               <p className="text-lg text-gray-600  leading-relaxed">
                 By incorporating these practices into the classroom routine,

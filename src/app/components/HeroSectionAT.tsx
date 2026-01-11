@@ -18,7 +18,7 @@ const HeroSectionAT = ({ openInquiryDialog }: HeroProps) => {
         className="absolute inset-0 z-0"
       >
         <img
-          src="/heroudl.jpg"
+          src="/heroat.jpeg"
           alt="Inclusion Background"
           className="w-full h-full object-cover opacity-60"
         />
