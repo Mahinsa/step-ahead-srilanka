@@ -28,7 +28,7 @@ const cardVariants = {
 
 // Updated image paths pointing directly to your public folder
 const demoWebsites = [
-  { title: "UDL", imageUrl: "/icons/udl.jpeg" },
+  { title: "Universal Design for Learning", imageUrl: "/icons/udl.jpeg" },
   { title: "Assistive Technology", imageUrl: "/icons/at.jpeg" },
   { title: "Inclusive Practices", imageUrl: "/icons/ip.jpeg" },
   { title: "Equity & Diversity", imageUrl: "/icons/e&d.jpeg" },
@@ -50,11 +50,11 @@ export default function Page() {
         {/* 1. About Us Section */}
         <AnimatedSection id="about" className="py-20 bg-white">
           <div className="max-w-4xl mx-auto px-6">
-            <AnimatedHeading className="text-3xl font-bold text-[#30718A] mb-8 uppercase tracking-widest">
+            <AnimatedHeading className="text-3xl font-bold text-[#30718A] mb-8 uppercase tracking-widest text-center">
               About Us
             </AnimatedHeading>
 
-            <div className="space-y-6 text-lg leading-relaxed text-gray-700">
+            <div className="space-y-6 text-lg leading-relaxed text-gray-700 text-justify">
               <p>
                 StepAhead Sri Lanka is a self-guided learning platform designed
                 to support teachers and educators in creating inclusive
@@ -62,7 +62,7 @@ export default function Page() {
               </p>
               <p>
                 Grounded in Universal Design for Learning (UDL) principles and
-                Assistive Technology, StepAhead Sri Lanka provides
+                Assistive Technology (AT), StepAhead Sri Lanka provides
                 evidence-based, culturally relevant, and practical strategies
                 that teachers can easily apply in Sri Lankan classrooms.
               </p>
@@ -70,9 +70,8 @@ export default function Page() {
                 The platform offers self-paced learning, downloadable templates,
                 and printable resources to use in day-to-day teaching. These
                 include UDL handouts, self-guided worksheets, and step-by-step
-                templates for implementing low-tech and low-cost assistive
-                technology tools that support students’ individual learning
-                needs.
+                templates for implementing low-tech and low-cost AT tools that
+                support students’ individual learning needs.
               </p>
               <p>
                 To help teachers connect theory with practice, StepAhead Sri
@@ -152,7 +151,7 @@ export default function Page() {
         </AnimatedSection>
       </main>
 
-      <Footer />
+      <Footer openInquiryDialog={openInquiryDialog} />
       <InquiryDialog isOpen={isDialogOpen} onClose={closeInquiryDialog} />
     </div>
   );

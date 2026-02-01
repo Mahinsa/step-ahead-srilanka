@@ -34,13 +34,17 @@ const fadeIn: Variants = {
 
 const navLinks = [
   { href: "/", label: "About Us" },
-  { href: "/udl", label: "UDL" },
+  { href: "/udl", label: "Universal Design for Learning" },
   { href: "/assistive-tech", label: "Assistive Techology" },
   { href: "/resources", label: "Resources" },
   { href: "/community", label: "Community" },
 ];
 
-const Footer = () => {
+interface HeaderProps {
+  openInquiryDialog: () => void;
+}
+
+const Footer = ({ openInquiryDialog }: HeaderProps) => {
   return (
     <motion.footer
       className="bg-[#1D3557] text-gray-300 py-12 lg:py-16 font-sans border-t border-white/5"
@@ -66,21 +70,21 @@ const Footer = () => {
               {/* Perfect Circle Logo Container */}
               <div className="bg-white w-20 h-20 rounded-full flex items-center justify-center overflow-hidden shadow-xl border-2 border-white/20">
                 <Image
-                  src="/step-ahead-logo.svg"
-                  alt="Ahead Sri Lanka Logo"
+                  src="/logo.jpeg"
+                  alt="Step Ahead Sri Lanka"
                   width={80}
                   height={80}
                   className="object-cover h-full w-full"
                 />
               </div>
               <span className="text-2xl font-bold text-white tracking-tight">
-                Step Ahead Sri Lanka
+                StepAhead Sri Lanka
               </span>
             </div>
             <p className="text-gray-300 leading-relaxed text-base max-w-md">
-              Empowering educators in Sri Lanka with tools and knowledge for
-              inclusive classrooms. Based on UDL and Assistive Technology
-              principles.
+              Empowering Sri Lankan educators with tools and knowledge for
+              inclusive classrooms based on Universal Design for Learning and
+              Assistive Technology.
             </p>
           </motion.div>
 
@@ -136,8 +140,9 @@ const Footer = () => {
                 className="bg-white text-[#1D3557] px-8 py-3 rounded-lg font-bold shadow-xl hover:bg-gray-100 transition-all w-full cursor-pointer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                onClick={openInquiryDialog}
               >
-                Support Us
+                Contact Us
               </motion.button>
             </div>
           </motion.div>

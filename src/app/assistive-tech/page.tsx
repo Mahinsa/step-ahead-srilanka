@@ -62,18 +62,6 @@ const ImageDownloadCardFor5P = ({
   <div className="relative group overflow-hidden rounded-xl border border-gray-200 shadow-lg mt-8 mb-4 bg-white p-4 w-fit mx-auto">
     <div className="relative rounded-lg overflow-hidden flex max-w-[400px] md:max-w-[450px]">
       <img src={src} alt={alt} className="w-full h-auto object-contain" />
-
-      {/* Dimming overlay and permanent download button */}
-      <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-        <a
-          href={downloadPath}
-          download
-          /* Adjusted padding and text size to fit the smaller 1/4 image scale */
-          className="bg-white text-[#30718A] px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 shadow-xl hover:scale-105 transition-transform whitespace-nowrap"
-        >
-          <Download size={16} /> Download
-        </a>
-      </div>
     </div>
   </div>
 );
@@ -124,7 +112,7 @@ export default function AssistiveTechPage() {
               Assistive Technology (AT)
             </AnimatedHeading>
 
-            <div className="space-y-6 text-lg leading-relaxed text-gray-700">
+            <div className="space-y-6 text-lg leading-relaxed text-gray-700 text-justify">
               <p>
                 Assistive Technology (AT) in education refers to the range of
                 tools, devices, and strategies that enhance access,
@@ -140,8 +128,8 @@ export default function AssistiveTechPage() {
               </p>
               <p>
                 Expanding on this, UNICEF (2022) and other global frameworks
-                categorize assistive technologies into three broad
-                types—low-tech, mid-tech, and high-tech.
+                categorize assistive technologies into three broad types as
+                low-tech, mid-tech, and high-tech.
               </p>
               {/* Tech Tools Section */}
               <div className="mt-20">
@@ -197,13 +185,13 @@ export default function AssistiveTechPage() {
               <p className="mb-15">
                 Globally and regionally, access to assistive technology is
                 guided by the 5Ps Framework developed by the World Health
-                Organization—People, Policy, Products, Provision, and Personnel.
-                This framework provides a holistic approach to building
-                inclusive education systems. For Sri Lanka, the 5Ps model offers
-                a roadmap to strengthen AT access through improved teacher
-                training, policy implementation, and the local development of
-                affordable assistive products that meet diverse learner needs
-                across both rural and urban settings.
+                Organization; People, Policy, Products, Provision, and
+                Personnel. This framework provides a holistic approach to
+                building inclusive education systems. For Sri Lanka, the 5Ps
+                model offers a roadmap to strengthen AT access through improved
+                teacher training, policy implementation, and the local
+                development of affordable assistive products that meet diverse
+                learner needs across both rural and urban settings.
               </p>
               <ImageDownloadCardFor5P
                 src="/at/5p.png"
@@ -219,13 +207,12 @@ export default function AssistiveTechPage() {
             {/* Main Section Header */}
             <div className="mb-16">
               <h2 className="text-4xl text-center font-extrabold text-[#30718A] tracking-tight mb-6">
-                How Assistive Technology Supports Learning in the Classroom
+                How AT Supports Learning in the Classroom
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
-                Assistive Technology (AT) is more than just a tool—it is a
-                bridge to independence. By providing tailored support, AT
-                empowers students to overcome barriers and reach their full
-                academic potential.
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
+                AT is more than just a tool, it is a bridge to independence. By
+                providing tailored support, AT empowers students to overcome
+                barriers and reach their full academic potential.
               </p>
             </div>
 
@@ -294,12 +281,6 @@ export default function AssistiveTechPage() {
               <h2 className="text-4xl text-center font-extrabold text-[#30718A] tracking-tight mb-6">
                 Addressing Practical Challenges
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
-                Assistive Technology (AT) is more than just a tool—it is a
-                bridge to independence. By providing tailored support, AT
-                empowers students to overcome barriers and reach their full
-                academic potential.
-              </p>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
@@ -347,7 +328,7 @@ export default function AssistiveTechPage() {
                   AT Tools for Classroom
                 </h2>
               </div>
-              <p className="mb-15 mt-15">
+              <p className="mb-15 mt-15 text-justify">
                 Within this section of StepAhead, you will find information and
                 infographics on a range of Low-Tech and Mid-Tech AT tools, along
                 with step-by-step visual guides showing how each can be used in
@@ -360,7 +341,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Communication Books
               </h2>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Allow students to express their needs, thoughts, and choices
                 using pictures, symbols, or words, supporting those with limited
                 verbal communication.
@@ -376,7 +357,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Visual Schedule
               </h2>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Displays daily activities or steps in a task through pictures or
                 text, helping students understand routines and transitions more
                 easily.
@@ -392,7 +373,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Graphic Organizers
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Provide visual frameworks for organizing ideas and information,
                 improving understanding, planning, and writing skills.
               </p>
@@ -407,7 +388,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Timers
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Help students manage time and stay focused by showing how long
                 they have for a task or break.
               </p>
@@ -422,7 +403,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Noise-Cancelling Headphones
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Reduce background noise and distractions, helping students
                 concentrate and stay calm in noisy environments.
               </p>
@@ -437,7 +418,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Speech-to-Text
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Converts spoken words into written text, reducing the need for
                 handwriting and supporting students with difficulties in writing
                 or typing.
@@ -453,7 +434,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Adaptive Keyboards
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Feature customized layouts, larger keys, or alternative input
                 methods to make typing easier for students with physical or
                 motor challenges.
@@ -469,7 +450,7 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Word Prediction and Writing Support Tools
               </h2>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Suggest words as students type and offer spelling or grammar
                 support, helping improve writing fluency and accuracy.
               </p>
@@ -484,23 +465,23 @@ export default function AssistiveTechPage() {
 
             <div className="space-y-6 text-lg leading-relaxed text-gray-700 mt-16">
               <h2 className="text-2xl font-bold text-[#30718A] mb-6">
-                Strategies for self-regulation
+                Strategies for Self-Regulation
               </h2>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Fidget Tools
               </h2>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Fidget tools are small, handheld objects that help students
                 focus, manage sensory needs, and release excess energy in
                 appropriate ways. Examples include stress balls, fidget
                 spinners, tangles, putty, textured keychains, and stretchy
                 bands. When used thoughtfully, fidget tools can improve
                 attention, reduce anxiety, and support students who struggle
-                with sitting still or maintaining focus—such as those with ADHD
+                with sitting still or maintaining focus such as those with ADHD
                 or sensory processing differences.
               </p>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Teachers can guide effective use by introducing fidget tools
                 intentionally, setting boundaries for when and how they’re used,
                 and choosing tools that are quiet and non-distracting. The goal
@@ -513,10 +494,10 @@ export default function AssistiveTechPage() {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
-                className="mt-20"
+                className="mt-20 mb-20"
               >
                 {/* Modern Browser Frame */}
-                <div className="relative max-w-5xl mx-auto">
+                <div className="relative max-w-3xl mx-auto">
                   <div className="bg-gray-800 rounded-t-xl p-3 flex items-center gap-2 shadow-2xl">
                     <div className="flex gap-1.5">
                       <div className="w-3 h-3 rounded-full bg-red-500" />
@@ -567,20 +548,20 @@ export default function AssistiveTechPage() {
                 <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
                 Calming Strategies
               </h2>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Calming strategies are techniques that help students manage
                 stress, emotions, and sensory overload. These strategies teach
                 self-awareness and emotional control, empowering students to
                 respond to challenges in positive ways.
               </p>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 Common calming strategies include:
               </p>
-              <div className="max-w-5xl mx-auto">
+              <div className="max-w-5xl mx-auto text-justify">
                 <h2 className="text-lg  mb-8 flex items-center gap-3">
                   <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
-                  Butterfly Breathing – Crossing arms over the chest like wings
-                  and taking slow, deep breaths to relax the body.
+                  Butterfly Breathing – Imagining or tracing a butterfly’s wings
+                  while slowly inhale and exhale to feel calm and centered.
                 </h2>
                 <h2 className="text-lg  mb-8 flex items-center gap-3">
                   <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
@@ -604,9 +585,6 @@ export default function AssistiveTechPage() {
                 </h2>
               </div>
               <div className="mb-8 flex flex-row items-stretch justify-center gap-6">
-                {/* We use items-stretch so all column divs take the height of the tallest item.
-      Removing 'max-w-3xl' and 'mx-auto' from individual divs to allow them to sit side-by-side.
-  */}
                 <div className="flex-1 min-w-0">
                   <ImageDownloadCardCalmStrategies
                     src="/at/butterfly.jpeg"
@@ -629,7 +607,7 @@ export default function AssistiveTechPage() {
                   />
                 </div>
               </div>
-              <p className="text-lg text-gray-600  leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 By incorporating these practices into the classroom routine,
                 teachers can create a supportive, emotionally safe environment
                 that encourages self-regulation, focus, and a positive mindset
@@ -646,14 +624,14 @@ export default function AssistiveTechPage() {
               Integrating AT Tools into Sri Lankan Classrooms through Case
               Studies
             </h2>
-            <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+            <div className="space-y-6 text-lg text-gray-700 leading-relaxed text-justify">
               <p>
-                Following the introduction to various Assistive Technology (AT)
-                tools, this section presents illustrative case studies that
-                demonstrate how these tools can make a meaningful difference in
-                supporting neurodiverse learners in Sri Lankan classrooms. While
-                these are not real classroom cases, they are based on realistic
-                and culturally relevant scenarios that reflect common teaching
+                Following the introduction to various AT tools, this section
+                presents illustrative case studies that demonstrate how these
+                tools can make a meaningful difference in supporting
+                neurodiverse learners in Sri Lankan classrooms. While these are
+                not real classroom cases, they are based on realistic and
+                culturally relevant scenarios that reflect common teaching
                 contexts across the country. Each story shows how low-tech and
                 mid-tech AT tools can be integrated into everyday lessons to
                 enhance participation, communication, and assessment.
@@ -865,7 +843,7 @@ export default function AssistiveTechPage() {
                     <strong>Grade:</strong> 3
                   </div>
                   <div>
-                    <strong>School:</strong> Primary School, Matara
+                    <strong>School:</strong> Primary Govt School, Matara
                   </div>
                   <div>
                     <strong>Need:</strong> Autism (ASD)
@@ -929,7 +907,8 @@ export default function AssistiveTechPage() {
                       <ul className="list-disc ml-5 space-y-2 text-gray-600">
                         <li>
                           A visual schedule was made using real photos of school
-                          spaces—his desk, the playground, and the library.
+                          spaces including his desk, the playground, and the
+                          library.
                         </li>
                         <li>
                           This made daily transitions predictable, reducing
@@ -987,7 +966,7 @@ export default function AssistiveTechPage() {
                   <p className="text-lg italic relative z-10">
                     “Once Nirmal had pictures to support his words, he didn’t
                     need to hide behind silence. His understanding was always
-                    there — he just needed a voice that suited him.”
+                    there, he just needed a voice that suited him.”
                   </p>
                   <p className="mt-4 font-bold text-[#4a90a4]">
                     — Ms. Fernando, Grade 3 Teacher
@@ -1173,7 +1152,7 @@ export default function AssistiveTechPage() {
                   />
                   <p className="text-lg italic relative z-10">
                     “Once we reduced the noise and offered visual supports,
-                    Amaya’s ideas shone through. She always had the ability—she
+                    Amaya’s ideas shone through. She always had the ability, she
                     just needed clarity and quiet.”
                   </p>
                   <p className="mt-4 font-bold text-[#4a90a4]">
@@ -1223,14 +1202,13 @@ export default function AssistiveTechPage() {
         </section>
         <section className="bg-white mt-16 mb-16">
           <div className="max-w-4xl mx-auto px-6">
-            <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+            <div className="space-y-6 text-lg text-gray-700 leading-relaxed text-justify">
               <p>
                 From handmade visual schedules and communication books to
                 digital tools like speech-to-text and captioned audio, these
-                examples show that effective assistive technology does not
-                depend on expensive devices but on creativity, cultural
-                relevance, and a belief that every child deserves a way to
-                succeed.
+                examples show that effective AT does not depend on expensive
+                devices but on creativity, cultural relevance, and a belief that
+                every child deserves a way to succeed.
               </p>
               <p>
                 AT serves as a bridge between student potential and meaningful
@@ -1240,11 +1218,11 @@ export default function AssistiveTechPage() {
                 strengths. The examples and case studies featured on this page
                 illustrate that inclusion does not rely on advanced technology
                 or large budgets, but on creativity, adaptability, and
-                understanding. By integrating low- and mid-tech AT strategies
+                understanding. By integrating low and mid-tech AT strategies
                 into daily teaching, Sri Lankan educators can foster more
                 equitable, engaging, and accessible learning environments.
                 StepAhead encourages teachers to continue exploring, adapting,
-                and sharing these practices—taking one step at a time toward
+                and sharing these practices taking one step at a time toward
                 inclusive education for all.
               </p>
             </div>
@@ -1252,7 +1230,7 @@ export default function AssistiveTechPage() {
         </section>
       </main>
 
-      <Footer />
+      <Footer openInquiryDialog={openInquiryDialog} />
       <InquiryDialog isOpen={isDialogOpen} onClose={closeInquiryDialog} />
     </div>
   );

@@ -61,20 +61,8 @@ const ImageDownloadCardSBA = ({
   downloadPath: string;
 }) => (
   <div className="relative group overflow-hidden rounded-xl border border-gray-200 shadow-lg mt-8 mb-4 bg-white p-4 w-fit mx-auto">
-    <div className="relative rounded-lg overflow-hidden flex max-w-[450px] md:max-w-[500px]">
+    <div className="relative rounded-lg overflow-hidden flex max-w-[650px] md:max-w-[700px]">
       <img src={src} alt={alt} className="w-full h-auto object-contain" />
-
-      {/* Dimming overlay and permanent download button */}
-      <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-        <a
-          href={downloadPath}
-          download
-          /* Adjusted padding and text size to fit the smaller 1/4 image scale */
-          className="bg-white text-[#30718A] px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 shadow-xl hover:scale-105 transition-transform whitespace-nowrap"
-        >
-          <Download size={16} /> Download
-        </a>
-      </div>
     </div>
   </div>
 );
@@ -94,11 +82,11 @@ export default function UDLPage() {
         {/* 1. INTRODUCTION SECTION */}
         <AnimatedSection id="about" className="py-20 bg-white">
           <div className="max-w-4xl mx-auto px-6">
-            <AnimatedHeading className="text-3xl font-bold text-[#30718A] mb-8 uppercase tracking-widest">
+            <AnimatedHeading className="text-3xl text-center font-bold text-[#30718A] mb-8 uppercase tracking-widest">
               Universal Design for Learning (UDL)
             </AnimatedHeading>
 
-            <div className="space-y-6 text-lg leading-relaxed text-gray-700">
+            <div className="space-y-6 text-lg leading-relaxed text-gray-700 text-justify">
               <p>
                 Universal Design for Learning (UDL) is a teaching approach that
                 helps make learning accessible and meaningful for all students,
@@ -107,16 +95,16 @@ export default function UDLPage() {
               <p>
                 UDL began in the 1990s through the work of the Center for
                 Applied Special Technology (CAST) in the United States. It was
-                inspired by the idea of universal design in
-                architecture—creating spaces that everyone can use from the
-                start, without needing special changes later.
+                inspired by the idea of universal design in architecture,
+                creating spaces that everyone can use from the start, without
+                needing special changes later.
               </p>
               <p>
                 In the same way, UDL encourages teachers to design lessons that
                 include flexibility and choice so every student can participate
                 and succeed. It supports learners with different abilities,
-                including students with Learning Barriers (LB) and Learning
-                Barriers and Learning Difficulties (LBLD).
+                including students with learning disabilities and
+                neurodiversity.
               </p>
               <p>
                 Grounded in research on how the brain learns, the UDL framework
@@ -288,22 +276,21 @@ export default function UDLPage() {
         {/* 2. CASE STUDY: AHAMED */}
         <section className="py-20 bg-gray-50 border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-6">
-            <h2 className="text-3xl font-bold text-[#30718A] mb-8">
+            <h2 className="text-3xl font-bold text-[#30718A] mb-8 text-center">
               Integrating UDL Principles into Sri Lankan Classrooms through Case
               Studies
             </h2>
-            <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+            <div className="space-y-6 text-lg text-gray-700 leading-relaxed text-justify">
               <p>
                 The case studies presented on this platform illustrate how the
-                principles of Universal Design for Learning (UDL) and Assistive
-                Technology (AT) can be meaningfully applied in Sri Lankan
-                classroom contexts. While these examples are not drawn from
-                specific real-life classrooms, they are based on authentic and
-                culturally relevant scenarios that reflect the everyday
+                principles of UDL and AT can be meaningfully applied in Sri
+                Lankan classroom contexts. While these examples are not drawn
+                from specific real-life classrooms, they are based on authentic
+                and culturally relevant scenarios that reflect the everyday
                 experiences, challenges, and opportunities faced by Sri Lankan
                 teachers. Each story demonstrates how educators can adapt UDL
-                principles—engagement, representation, and action and
-                expression—through the use of practical, low-cost, and locally
+                principles; engagement, representation, and action and
+                expression, through the use of practical, low-cost, and locally
                 feasible assistive tools. These case studies are designed to
                 connect theory with practice, showing how inclusive strategies
                 can be implemented in both rural and urban classrooms with
@@ -459,7 +446,7 @@ export default function UDLPage() {
                     size={40}
                   />
                   <p className="text-lg italic relative z-10">
-                    “Ahamed already understood the lessons — he just needed
+                    “Ahamed already understood the lessons, he just needed
                     multiple ways to engage, process, and show what he knows.
                     UDL and strength-based assessment helped him participate and
                     succeed in ways that suited his strengths.”
@@ -524,7 +511,7 @@ export default function UDLPage() {
                     <strong>Grade:</strong> 7
                   </div>
                   <div>
-                    <strong>School:</strong> Monaragala District
+                    <strong>School:</strong> Govt School Monaragala
                   </div>
                   <div>
                     <strong>Need:</strong> ADHD
@@ -541,12 +528,12 @@ export default function UDLPage() {
                   <p className="text-gray-700 leading-relaxed italic">
                     Kasun’s teacher, Mr. Silva, noticed that he often left tasks
                     incomplete, became distracted during lessons, and disrupted
-                    peers unintentionally. Traditional teaching methods — long
-                    explanations, copying from the board, and individual written
-                    exercises — did not match his learning style. Mr. Silva
-                    wanted to support Kasun using UDL so he could remain
-                    engaged, access content, and demonstrate understanding in
-                    ways suited to his strengths.
+                    peers unintentionally. Traditional teaching methods such as
+                    long explanations, copying from the board, and individual
+                    written exercises which did not match his learning style.
+                    Mr. Silva wanted to support Kasun using UDL so he could
+                    remain engaged, access content, and demonstrate
+                    understanding in ways suited to his strengths.
                   </p>
                 </div>
 
@@ -715,10 +702,10 @@ export default function UDLPage() {
         <AnimatedSection className="py-20 bg-[#f9fafb]">
           <div className="max-w-4xl mx-auto px-6">
             <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-              <h2 className="text-3xl font-bold text-[#30718A] mb-8">
+              <h2 className="text-3xl font-bold text-[#30718A] mb-8 text-center">
                 Strength-Based Assessment (SBA) and Its Connection to UDL
               </h2>
-              <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+              <div className="space-y-6 text-lg text-gray-700 leading-relaxed text-justify">
                 <p>
                   Strength-Based Assessment (SBA) is an approach that focuses on
                   what learners can do, rather than what they struggle with.
@@ -730,7 +717,7 @@ export default function UDLPage() {
                   Traditional or deficit-based assessments often assume that all
                   students learn and express knowledge in the same way (Kida et
                   al., 2016). This can lead to an incomplete understanding of
-                  students’ true abilities—especially for learners with
+                  students’ true abilities, especially for learners with
                   disabilities or learning differences (Puranik, 2024). Such
                   systems often overlook the cultural and contextual factors
                   that shape how students learn (Abayasekara, 2020;
@@ -745,13 +732,13 @@ export default function UDLPage() {
                   and promoting fairness (Pisha & Coyne, 2001).
                 </p>
                 <p>
-                  By using Equitable Assessment Arrangements (EAA) — such as
-                  oral responses, visuals, or alternative formats — teachers can
-                  give every learner the chance to meet learning outcomes in
-                  ways that suit their strengths (Bessant, 2012; RMIT
-                  University, n.d.). Together, UDL and SBA promote a shift from
-                  seeing differences as challenges to viewing them as unique
-                  opportunities for learning — ensuring that all students,
+                  By using Equitable Assessment Arrangements (EAA) such as oral
+                  responses, visuals, or alternative formats, teachers can give
+                  every learner the chance to meet learning outcomes in ways
+                  that suit their strengths (Bessant, 2012; RMIT University,
+                  n.d.). Together, UDL and SBA promote a shift from seeing
+                  differences as challenges to viewing them as unique
+                  opportunities for learning ensuring that all students,
                   regardless of ability or background, can demonstrate their
                   potential.
                 </p>
@@ -766,7 +753,7 @@ export default function UDLPage() {
         </AnimatedSection>
       </main>
 
-      <Footer />
+      <Footer openInquiryDialog={openInquiryDialog} />
       <InquiryDialog isOpen={isDialogOpen} onClose={closeInquiryDialog} />
     </div>
   );
