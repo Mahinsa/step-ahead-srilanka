@@ -14,6 +14,8 @@ import {
   PenTool,
   Divide,
   ExternalLink,
+  FileImage,
+  Eye,
 } from "lucide-react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -287,7 +289,7 @@ export default function AssistiveTechPage() {
               {[
                 {
                   title: "AT “Burnout”",
-                  desc: " Occurs when students are overwhelmed by technology.Consistent guidance is required to ensure tools adapt to their unique needs.",
+                  desc: " Occurs when students are overwhelmed by technology. Consistent guidance is required to ensure tools adapt to their unique needs.",
                   icon: <Layout className="w-6 h-6" />,
                 },
                 {
@@ -338,7 +340,7 @@ export default function AssistiveTechPage() {
               </p>
 
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>📘</span>
                 Communication Books
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -354,7 +356,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>🗓️</span>
                 Visual Schedule
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -370,7 +372,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>🧩</span>
                 Graphic Organizers
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -385,7 +387,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>⏰</span>
                 Timers
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -400,7 +402,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>🎧</span>
                 Noise-Cancelling Headphones
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -415,7 +417,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>🗣️</span>
                 Speech-to-Text
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -431,7 +433,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>⌨️</span>
                 Adaptive Keyboards
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -447,7 +449,7 @@ export default function AssistiveTechPage() {
                 />
               </div>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>✍️</span>
                 Word Prediction and Writing Support Tools
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -468,7 +470,7 @@ export default function AssistiveTechPage() {
                 Strategies for Self-Regulation
               </h2>
               <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                <span>🪀</span>
                 Fidget Tools
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -543,9 +545,73 @@ export default function AssistiveTechPage() {
                   </div>
                 </div>
               </motion.div>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="mt-20 bg-gradient-to-br from-[#f0f7f9] to-white p-1 rounded-xl border border-[#4a90a4]/10 shadow-xl overflow-hidden"
+              >
+                <div className="flex flex-col lg:flex-row items-stretch">
+                  {/* Left: Content Side */}
+                  <div className="flex-1 m-8">
+                    <div className="flex items-center gap-2 mb-4">
+                      <div className="bg-[#30718A] p-2 rounded-lg text-white">
+                        <FileImage size={20} />
+                      </div>
+                      <span className="text-sm font-bold text-[#30718A] uppercase tracking-wider">
+                        Teacher Resource
+                      </span>
+                    </div>
 
-              <h2 className="text-xl font-bold mb-8 flex items-center gap-3">
-                <span className="w-2 h-2 bg-gray-800 rounded-full shrink-0"></span>
+                    <h3 className="text-3xl font-bold text-[#30718A] mb-6 leading-tight">
+                      Social Story
+                    </h3>
+
+                    <p className="text-gray-700 mb-8 leading-relaxed text-lg">
+                      Using Fidget Tools Responsibly To help students understand
+                      how and when to use fidget tools, StepAhead Sri Lanka
+                      offers a short social story. This story models positive
+                      and appropriate ways to use fidget tools to support focus,
+                      calmness, and learning success.
+                    </p>
+                    <p className="text-gray-700 mb-8 leading-relaxed text-lg">
+                      Students and teachers can read this story together to
+                      build awareness and encourage responsible use of fidget
+                      tools in classrooms.
+                    </p>
+
+                    <div className="flex flex-row items-stretch gap-4">
+                      <a
+                        href="/at/social-story.pdf"
+                        download
+                        className="flex items-center justify-center gap-2 bg-[#30718A] hover:bg-[#255a6e] text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-[#30718A]/20 active:scale-95 whitespace-nowrap"
+                      >
+                        <Download size={15} /> Download Social Story
+                      </a>
+                      <button
+                        onClick={() =>
+                          window.open("/at/social-story.pdf", "_blank")
+                        }
+                        className="flex items-center justify-center gap-2 bg-white border-2 border-[#30718A] text-[#30718A] hover:bg-[#30718A]/5 px-8 py-4 rounded-xl font-bold transition-all whitespace-nowrap cursor-pointer"
+                      >
+                        <Eye size={15} /> Preview Full Size
+                      </button>
+                    </div>
+                  </div>
+
+                  {/* Right: Modern Image Preview Side */}
+                  <div className="flex-1 min-h-[400px] relative group  bg-gray-100">
+                    <img
+                      src="/at/social-story.jpeg"
+                      alt="Social Story Preview"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-95"
+                    />
+                  </div>
+                </div>
+              </motion.div>
+
+              <h2 className="text-xl font-bold mt-16 mb-8 flex items-center gap-3">
+                <span>🌈</span>
                 Calming Strategies
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
@@ -559,29 +625,16 @@ export default function AssistiveTechPage() {
               </p>
               <div className="max-w-5xl mx-auto text-justify">
                 <h2 className="text-lg  mb-8 flex items-center gap-3">
-                  <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
                   Butterfly Breathing – Imagining or tracing a butterfly’s wings
                   while slowly inhale and exhale to feel calm and centered.
                 </h2>
                 <h2 className="text-lg  mb-8 flex items-center gap-3">
-                  <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
                   Rainbow Breathing – Imagining or tracing a rainbow in the air
                   while inhaling and exhaling to promote calmness.
                 </h2>
                 <h2 className="text-lg  mb-8 flex items-center gap-3">
-                  <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
                   Five-Finger Breathing – Tracing each finger with the opposite
                   hand while breathing in and out to focus and ground attention.
-                </h2>
-                <h2 className="text-lg  mb-8 flex items-center gap-3">
-                  <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
-                  Progressive Muscle Relaxation – Tensing and relaxing muscles
-                  to release physical stress.
-                </h2>
-                <h2 className="text-lg  mb-8 flex items-center gap-3">
-                  <span className="w-1 h-1 bg-gray-800 rounded-full shrink-0"></span>
-                  Mindful Listening or Visualization – Focusing on sounds or
-                  mental images of calm places to settle the mind.
                 </h2>
               </div>
               <div className="mb-8 flex flex-row items-stretch justify-center gap-6">
@@ -589,23 +642,48 @@ export default function AssistiveTechPage() {
                   <ImageDownloadCardCalmStrategies
                     src="/at/butterfly.jpeg"
                     alt="butterfly"
-                    downloadPath="/udl/butterfly.jpeg"
+                    downloadPath="/at/butterfly.jpeg"
                   />
                 </div>
                 <div className="flex-1 min-w-0">
                   <ImageDownloadCardCalmStrategies
                     src="/at/rainbow.jpeg"
                     alt="rainbow"
-                    downloadPath="/udl/rainbow.jpeg"
+                    downloadPath="/at/rainbow.jpeg"
                   />
                 </div>
                 <div className="flex-1 min-w-0">
                   <ImageDownloadCardCalmStrategies
                     src="/at/5fingers.jpeg"
                     alt="fivefingers"
-                    downloadPath="/udl/5fingers.jpeg"
+                    downloadPath="/at/5fingers.jpeg"
                   />
                 </div>
+              </div>
+
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
+                Progressive Muscle Relaxation – Tensing and relaxing muscles to
+                release physical stress.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
+                Mindful Listening or Visualization – Focusing on sounds or
+                mental images of calm places to settle the mind.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed text-justify">
+                Five Senses Calm Down – Noticing and naming things you can see,
+                hear, smell, taste, and touch to feel calm and present in the
+                moment.
+              </p>
+              <div className="mb-8 flex flex-row items-stretch justify-center gap-6">
+                <div className="flex-1 min-w-0"></div>
+                <div className="flex-1 min-w-0">
+                  <ImageDownloadCardCalmStrategies
+                    src="/at/5senses.jpeg"
+                    alt="butterfly"
+                    downloadPath="/at/5senses.jpeg"
+                  />
+                </div>
+                <div className="flex-1 min-w-0"></div>
               </div>
               <p className="text-lg text-gray-600 leading-relaxed text-justify">
                 By incorporating these practices into the classroom routine,
@@ -1004,9 +1082,9 @@ export default function AssistiveTechPage() {
 
                 <div className="max-w-4xl mx-auto">
                   <ImageDownloadCard
-                    src="/at/case-study2.png"
+                    src="/at/case-study2.jpeg"
                     alt="Nirmal Case Study Infographic"
-                    downloadPath="/at/case-study2.png"
+                    downloadPath="/at/case-study2.jpeg"
                   />
                 </div>
               </div>
@@ -1191,9 +1269,9 @@ export default function AssistiveTechPage() {
 
                 <div className="max-w-4xl mx-auto">
                   <ImageDownloadCard
-                    src="/at/case-study3.png"
+                    src="/at/case-study3.jpeg"
                     alt="Amaya Case Study Infographic"
-                    downloadPath="/at/case-study3.png"
+                    downloadPath="/at/case-study3.jpeg"
                   />
                 </div>
               </div>

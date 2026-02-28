@@ -245,14 +245,14 @@ export default function UDLPage() {
 
                   <div className="flex flex-row items-stretch gap-4">
                     <a
-                      href="/udl/guide.png"
+                      href="/udl/guide.jpeg"
                       download
                       className="flex items-center justify-center gap-2 bg-[#30718A] hover:bg-[#255a6e] text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-[#30718A]/20 active:scale-95 whitespace-nowrap"
                     >
                       <Download size={15} /> Download Leaflet
                     </a>
                     <button
-                      onClick={() => window.open("/udl/guide.png", "_blank")}
+                      onClick={() => window.open("/udl/guide.jpeg", "_blank")}
                       className="flex items-center justify-center gap-2 bg-white border-2 border-[#30718A] text-[#30718A] hover:bg-[#30718A]/5 px-8 py-4 rounded-xl font-bold transition-all whitespace-nowrap cursor-pointer"
                     >
                       <Eye size={15} /> Preview Full Size
@@ -263,7 +263,7 @@ export default function UDLPage() {
                 {/* Right: Modern Image Preview Side */}
                 <div className="flex-1 min-h-[400px] relative group  bg-gray-100">
                   <img
-                    src="/udl/guide.png"
+                    src="/udl/guide.jpeg"
                     alt="UDL Leaflet Preview"
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-95"
                   />
@@ -487,9 +487,9 @@ export default function UDLPage() {
 
                 {/* Downloadable Image Card */}
                 <ImageDownloadCard
-                  src="/udl/ahamed.png"
+                  src="/udl/ahamed.jpeg"
                   alt="Ahamed Case Study Infographic"
-                  downloadPath="/udl/ahamed.png"
+                  downloadPath="/udl/ahamed.jpeg"
                 />
               </div>
             </div>
@@ -689,9 +689,9 @@ export default function UDLPage() {
 
                 {/* Downloadable Image Card */}
                 <ImageDownloadCard
-                  src="/udl/kasun.png"
+                  src="/udl/kasun.jpeg"
                   alt="Kasun Case Study Infographic"
-                  downloadPath="/udl/kasun.png"
+                  downloadPath="/udl/kasun.jpeg"
                 />
               </div>
             </div>
